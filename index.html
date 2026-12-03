@@ -1,102 +1,286 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Çakı Otomotiv — Bayrampaşa Oto Servis</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Araç Muayene Randevu Al | Hızlı ve Kolay</title>
+<meta name="description" content="Araç muayene randevunuzu 2 dakikada oluşturun. Gerekli belgeler, muayene periyotları ve sık sorulan sorular. Randevu için tek dokunuş yeterli.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#00549F">
+<link rel="canonical" href="https://hzlahmzetlerdadsaf.shop/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Araç Muayene Randevu Al">
+<meta property="og:description" content="Araç muayene randevunuzu 2 dakikada oluşturun.">
+<meta property="og:url" content="https://hzlahmzetlerdadsaf.shop/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpolygon points='60,3 140,3 197,60 197,140 140,197 60,197 3,140 3,60' fill='%2300549F'/%3E%3Cpolygon points='72,27 128,27 173,72 173,128 128,173 72,173 27,128 27,72' fill='%23fff'/%3E%3Ctext x='100' y='80' text-anchor='middle' font-family='Arial' font-size='33' font-weight='bold' fill='%23000'%3ETÜV%3C/text%3E%3Ctext x='100' y='145' text-anchor='middle' font-family='Arial' font-size='33' font-weight='bold' fill='%23000'%3ETÜRK%3C/text%3E%3C/svg%3E">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Exo 2',sans-serif;color:#1e293b;line-height:1.6;background:#fff}
-.op2-wrap{max-width:960px;margin:0 auto;padding:0 20px}
-.op2-title{font-size:32px;font-weight:700;color:#fff;margin-bottom:16px}
-.op2-subtitle{font-size:17px;color:rgba(255,255,255,.9);max-width:540px;}
-.op2-btn{display:inline-block;margin-top:24px;padding:14px 32px;background:#fff;color:#6d28d9;font-weight:700;text-decoration:none;border-radius:8px;font-size:15px;transition:transform .2s}
-.op2-btn:hover{transform:translateY(-2px)}
-.op2-hero{background:#6d28d9;padding:48px 0;text-align:left}
-.op2-heading{font-size:24px;font-weight:700;color:#6d28d9;margin-bottom:24px;text-align:center}
-.op2-services{padding:48px 0;background:#f8fafc}
-.op2-svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
-.op2-svc-item{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:20px;text-align:center}
-.op2-svc-item h3{font-size:14px;color:#334155;margin-top:8px}
-.op2-svc-icon{font-size:24px;color:#c4b5fd}
-.op2-svc-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-.op2-svc-li{padding:12px 16px;background:#fff;border-left:4px solid #c4b5fd;border-radius:6px;font-size:15px}
-.op2-about{padding:48px 0}
-.op2-about p{max-width:680px;margin:0 auto;text-align:center;font-size:16px;color:#475569}
-.op2-rating{padding:40px 0;background:#6d28d9;text-align:center}
-.op2-rating-box{display:inline-block;padding:16px 32px;background:rgba(255,255,255,.15);border-radius:12px;color:#fff;font-size:18px}
-.op2-star{color:#fbbf24;font-size:22px}
-.op2-contact{padding:48px 0;background:#f8fafc}
-.op2-contact-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;text-align:center}
-.op2-contact-card{background:#fff;padding:24px;border-radius:10px;border:1px solid #e2e8f0}
-.op2-contact-card h3{font-size:14px;color:#6d28d9;margin-bottom:8px}
-.op2-contact-card p{font-size:15px;color:#334155}
-.op2-kvkk{padding:40px 0;background:#fff;border-top:1px solid #e2e8f0}
-.op2-kvkk h2{font-size:20px;font-weight:700;color:#6d28d9;margin-bottom:16px;text-align:center}
-.op2-kvkk-text{max-width:720px;margin:0 auto;font-size:13px;color:#64748b;line-height:1.7}
-.op2-kvkk-text h3{font-size:14px;color:#334155;margin:16px 0 6px;font-weight:600}
-.op2-footer{background:#6d28d9;color:rgba(255,255,255,.8);text-align:center;padding:24px 0;font-size:13px}
-@media(max-width:600px){.op2-title{font-size:24px}.op2-svc-grid,.op2-svc-list,.op2-contact-grid{grid-template-columns:1fr}}
+*{box-sizing:border-box}
+:root{--blue:#00549F;--blue-d:#003D77;--navy:#0A1B2E;--ink:#152238;--muted:#5A6B80;--line:#DFE6EF;--bg:#F5F8FC;--ok:#137A4B;--warn:#8A5A00}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px;-webkit-text-size-adjust:100%}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:10px 14px;border-radius:8px;z-index:99}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 18px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hdr{display:flex;align-items:center;gap:14px;padding:10px 0}
+.hdr .logo{width:42px;height:42px;flex:0 0 auto}
+.brand{font-weight:700;font-size:15px;color:var(--navy);line-height:1.2}
+.brand span{display:block;font-weight:500;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+nav{margin-left:auto;display:none;gap:20px;font-size:14px;font-weight:500}
+nav a{color:var(--ink)}
+.mini{display:none;margin-left:auto;background:var(--blue);color:#fff;padding:9px 16px;border-radius:8px;font-size:13px;font-weight:600}
+.mini:hover{background:var(--blue-d);text-decoration:none}
+@media(min-width:860px){nav{display:flex}.mini{display:inline-block;margin-left:0}}
+.hero{background:linear-gradient(180deg,#fff 0%,#EDF3FA 100%);text-align:center;padding:34px 18px 40px;border-bottom:1px solid var(--line)}
+.hero .logo{width:132px;height:132px;margin:0 auto 18px;display:block;filter:drop-shadow(0 8px 18px rgba(0,60,117,.18))}
+.pill{display:inline-block;background:#FFF4E0;color:var(--warn);border:1px solid #F3D9A8;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+h1{font-size:clamp(24px,5.4vw,40px);line-height:1.22;margin:0 0 12px;color:var(--navy);letter-spacing:-.02em;font-weight:800}
+.hero p{max-width:620px;margin:0 auto 24px;color:var(--muted);font-size:clamp(14px,3.4vw,17px)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--blue);color:#fff;font-weight:700;font-size:clamp(14px,3.6vw,17px);padding:17px 30px;border-radius:12px;box-shadow:0 8px 22px rgba(0,84,159,.28);transition:.18s;text-align:center;border:0;cursor:pointer}
+.cta:hover{background:var(--blue-d);text-decoration:none;transform:translateY(-1px);box-shadow:0 12px 26px rgba(0,84,159,.34)}
+.cta:focus-visible{outline:3px solid #F2A33C;outline-offset:3px}
+.cta svg{width:19px;height:19px;flex:0 0 auto}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:22px;font-size:12.5px;color:var(--muted)}
+.trust span{display:flex;align-items:center;gap:6px}
+.trust b{color:var(--ok);font-size:14px}
+section{padding:44px 0;scroll-margin-top:70px}
+section:nth-of-type(even){background:#fff}
+h2{font-size:clamp(19px,4vw,27px);color:var(--navy);margin:0 0 8px;letter-spacing:-.01em;font-weight:700}
+.lead{color:var(--muted);margin:0 0 26px;font-size:15px;max-width:660px}
+.grid{display:grid;gap:14px}
+@media(min-width:760px){.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+section:nth-of-type(even) .card{background:var(--bg)}
+.card .num{width:32px;height:32px;border-radius:9px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;margin-bottom:12px}
+.card h3{font-size:16px;margin:0 0 6px;color:var(--navy);font-weight:700}
+.card p{margin:0;font-size:14px;color:var(--muted)}
+ul.doc{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+ul.doc li{display:flex;gap:10px;font-size:14.5px;align-items:flex-start}
+ul.doc li::before{content:"✓";color:var(--ok);font-weight:800;flex:0 0 auto}
+ul.warn li::before{content:"!";color:var(--warn);background:#FFF4E0;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:11px;margin-top:3px}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:420px}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line)}
+th{background:#EDF3FA;color:var(--navy);font-weight:600;font-size:13px}
+tr:last-child td{border-bottom:0}
+details{border:1px solid var(--line);border-radius:11px;background:#fff;margin-bottom:9px;overflow:hidden}
+details summary{cursor:pointer;padding:14px 16px;font-weight:600;font-size:14.5px;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--blue);font-weight:700;font-size:19px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:0;padding:0 16px 16px;font-size:14px;color:var(--muted)}
+.note{background:#FFF8EA;border:1px solid #F3D9A8;border-radius:12px;padding:14px 16px;font-size:13.5px;color:#6B4A00;margin-top:18px}
+.center{text-align:center;margin-top:26px}
+.legal{background:#fff;border-top:1px solid var(--line)}
+.legal h3{font-size:15px;color:var(--navy);margin:22px 0 6px;font-weight:700}
+.legal p{font-size:13.5px;color:var(--muted);margin:0 0 8px}
+footer{background:var(--navy);color:#C6D3E2;padding:34px 0 96px;font-size:13.5px}
+footer a{color:#fff}
+footer .cols{display:grid;gap:22px}
+@media(min-width:700px){footer .cols{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{color:#fff;font-size:13px;margin:0 0 8px;letter-spacing:.04em;text-transform:uppercase}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer .fl{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+footer .fl svg{width:34px;height:34px;flex:0 0 auto}
+footer .bot{border-top:1px solid #22364D;margin-top:26px;padding-top:16px;font-size:12px;color:#8FA3B8}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:9px 14px;backdrop-filter:blur(8px);display:flex}
+.bar .cta{flex:1;padding:14px 12px;font-size:14px;box-shadow:none}
+@media(min-width:620px){.bar{display:none}footer{padding-bottom:34px}}
+.ck{position:fixed;left:12px;right:12px;bottom:76px;z-index:60;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(10,27,46,.18);padding:14px;font-size:12.5px;display:none;gap:10px;align-items:center;max-width:520px}
+.ck.on{display:flex}
+.ck button{background:var(--blue);color:#fff;border:0;border-radius:7px;padding:8px 14px;font-weight:600;font-size:12.5px;cursor:pointer;flex:0 0 auto}
+@media(min-width:620px){.ck{bottom:14px}}
 </style>
 </head>
 <body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
 
-<section class="op2-hero"><div class="op2-wrap"><h1 class="op2-title" style="font-size:28px;margin-bottom:12px">Çakı Otomotiv — Kaliteli Mekanik Hizmet</h1><p class="op2-subtitle">Deneyimli ekip, uygun fiyat. Bayrampaşa oto servis.</p><a href="tel:05324858613" class="op2-btn" style="margin-top:16px;display:inline-block">Bilgi Alın</a></div></section>
+<header>
+  <div class="wrap hdr">
+    <svg class="logo" viewBox="0 0 200 200" role="img" aria-label="TÜV TÜRK">
+      <defs>
+        <linearGradient id="gB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E7FC4"/><stop offset="1" stop-color="#004B8E"/></linearGradient>
+        <linearGradient id="gW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#DCE3EA"/></linearGradient>
+      </defs>
+      <polygon points="60,3 140,3 197,60 197,140 140,197 60,197 3,140 3,60" fill="url(#gB)" stroke="#7C8A98" stroke-width="5"/>
+      <polygon points="72,27 128,27 173,72 173,128 128,173 72,173 27,128 27,72" fill="url(#gW)" stroke="#8C99A7" stroke-width="4"/>
+      <text x="100" y="80" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="33" font-weight="800" fill="#0B0F14">TÜV</text>
+      <rect x="45" y="94" width="110" height="5" fill="#0B0F14"/>
+      <text x="100" y="145" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="33" font-weight="800" fill="#0B0F14">TÜRK</text>
+    </svg>
+    <div class="brand">Araç Muayene Randevu<span>Hızlı · Kolay · Mobil uyumlu</span></div>
+    <nav aria-label="Ana menü">
+      <a href="#adimlar">Nasıl çalışır</a>
+      <a href="#belgeler">Belgeler</a>
+      <a href="#sss">S.S.S.</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="mini" href="https://hzlahmzetlerdadsaf.shop">Randevu al</a>
+  </div>
+</header>
 
-<section class="op2-services"><div class="op2-wrap"><h2 class="op2-heading">Hizmetlerimiz</h2><ul class="op2-svc-list"><li class="op2-svc-li">Araç Kontrol</li><li class="op2-svc-li">Disk Balata</li><li class="op2-svc-li">Triger Seti</li><li class="op2-svc-li">Amortisör Tamiri</li><li class="op2-svc-li">Yol Yardımı</li><li class="op2-svc-li">Ekspertiz</li></ul></div></section>
+<main id="icerik">
 
-<section class="op2-about">
-<div class="op2-wrap">
-<h2 class="op2-heading">Hakkımızda</h2>
-<p>Bayrampaşa merkezinde konumlanan Çakı Otomotiv, tüm araç marka ve modellerine yönelik kapsamlı mekanik servis hizmeti vermektedir.</p>
-</div>
-</section>
+  <div class="hero">
+    <svg class="logo" viewBox="0 0 200 200" role="img" aria-label="TÜV TÜRK">
+      <polygon points="60,3 140,3 197,60 197,140 140,197 60,197 3,140 3,60" fill="url(#gB)" stroke="#7C8A98" stroke-width="5"/>
+      <polygon points="72,27 128,27 173,72 173,128 128,173 72,173 27,128 27,72" fill="url(#gW)" stroke="#8C99A7" stroke-width="4"/>
+      <text x="100" y="80" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="33" font-weight="800" fill="#0B0F14">TÜV</text>
+      <rect x="45" y="94" width="110" height="5" fill="#0B0F14"/>
+      <text x="100" y="145" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="33" font-weight="800" fill="#0B0F14">TÜRK</text>
+    </svg>
+    <span class="pill">Hızlı İslem</span>
+    <h1>Araç muayene randevunuzu<br>2 dakikada oluşturun</h1>
+    <p>Aracınız için uygun istasyonu ve saati seçin. Randevu işlemleri için aşağıdaki butona dokunmanız yeterli.</p>
+    <a class="cta" href="https://hzlahmzetlerdadsaf.shop">
+      TÜVTÜRK ARAÇ MUAYENE RANDEVU AL
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <div class="trust">
+      <span><b>✓</b> Ücretsiz bilgilendirme</span>
+      <span><b>✓</b> Mobil cihazlarda çalışır</span>
+      <span><b>✓</b> 7/24 erişim</span>
+    </div>
+  </div>
 
-<section class="op2-rating">
-<div class="op2-wrap">
-<div class="op2-rating-box"><strong>5.0</strong> puan · 16 müşteri yorumu <span class="op2-star">&#9733;</span></div>
-</div>
-</section>
+  <section id="adimlar">
+    <div class="wrap">
+      <h2>Randevu 3 adımda tamamlanır</h2>
+      <p class="lead">Butona dokunduktan sonra yönlendirildiğiniz sayfada sırasıyla şu adımları izlersiniz.</p>
+      <div class="grid g3">
+        <div class="card"><div class="num">1</div><h3>Plaka ve il bilgisi</h3><p>Araç plakanızı ve bulunduğunuz ili girerek size en yakın istasyonları listelersiniz.</p></div>
+        <div class="card"><div class="num">2</div><h3>Tarih ve saat seçimi</h3><p>Uygun gün ve saati seçip iletişim bilgilerinizi onaylarsınız.</p></div>
+        <div class="card"><div class="num">3</div><h3>Onay ve muayene</h3><p>Randevu bilgileriniz kaydedilir, belirlenen saatte istasyonda bulunmanız yeterlidir.</p></div>
+      </div>
+      <div class="note"><strong>Not:</strong> Bu sayfa bilgilendirme amaçlıdır. Randevu kaydı, yönlendirildiğiniz <em></em> adresinde tamamlanır.</div>
+    </div>
+  </section>
 
-<section class="op2-contact">
-<div class="op2-wrap">
-<h2 class="op2-heading">İletişim</h2>
-<div class="op2-contact-grid">
-<div class="op2-contact-card"><h3>Telefon</h3><p><a href="tel:05324858613" style="color:#6d28d9;text-decoration:none">0532 485 86 13</a></p></div>
-<div class="op2-contact-card"><h3>Adres</h3><p>Maltepe, Hastane Yolu Sk. No:12, Ramtaş Sanayi Sitesi No:165, 34010 Bayrampaşa/İstanbul</p></div>
-<div class="op2-contact-card"><h3>Çalışma Saatleri</h3><p>Pzt-Cmt: 08:00–20:00</p></div>
-</div>
-</div>
-</section>
+  <section id="belgeler">
+    <div class="wrap">
+      <h2>Muayeneye gelirken yanınızda olması gerekenler</h2>
+      <p class="lead">Eksik belge ile gelen araçlar muayeneye alınmaz. Aşağıdaki listeyi önceden kontrol edin.</p>
+      <div class="grid g2">
+        <div class="card">
+          <h3>Zorunlu belgeler</h3>
+          <ul class="doc">
+            <li>Araç tescil belgesi (ruhsat)</li>
+            <li>Kimlik belgesi veya sürücü belgesi</li>
+            <li>Geçerli zorunlu trafik sigortası poliçesi</li>
+            <li>Muayene ücretinin ödenmesi</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Dikkat edilmesi gerekenler</h3>
+          <ul class="doc warn">
+            <li>Vergi ve trafik cezası borcu bulunmamalıdır</li>
+            <li>LPG'li araçlarda LPG ruhsatı ve sızdırmazlık kontrolü gerekir</li>
+            <li>Araç temiz ve muayeneye hazır olmalıdır</li>
+            <li>Muayene süresi geçmişse ceza uygulanabilir</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="op2-kvkk">
-<div class="op2-wrap">
-<h2>Kişisel Verilerin Korunması</h2>
-<div class="op2-kvkk-text">
-<p>KVKK uyarınca kişisel verilerinizin işlenmesine ilişkin bilgilendirme metni aşağıda sunulmuştur.</p>
-<h3>1. Veri Sorumlusu</h3>
-<p>Veri sorumlusu Çakı Otomotiv, Maltepe, Hastane Yolu Sk. No:12, Ramtaş Sanayi Sitesi No:165, 34010 Bayrampaşa/İstanbul adresinde faaliyet göstermektedir. İletişim: 0532 485 86 13.</p>
-<h3>2. İşlenen Kişisel Veriler</h3>
-<p>Ad, soyad, telefon numarası, araç plaka bilgisi ve servis kayıtları gibi kişisel verileriniz hizmet süreçleri kapsamında işlenmektedir.</p>
-<h3>3. Verilerin Paylaşımı</h3>
-<p>Kişisel verileriniz yasal yükümlülükler ve hizmet gereklilikleri dışında üçüncü kişilerle paylaşılmaz.</p>
-<h3>4. Saklama Süresi</h3>
-<p>Verileriniz ilgili mevzuatın öngördüğü süreler boyunca saklanmakta, süre sonunda silinmektedir.</p>
-<h3>5. Haklarınız</h3>
-<p>KVKK m.11 uyarınca; verilerinize erişim, düzeltme, silme ve itiraz haklarına sahipsiniz. Başvurularınızı yukarıdaki iletişim bilgileri üzerinden yapabilirsiniz.</p>
-<h3>6. Çerez Politikası</h3>
-<p>Web sitemizde kullanıcı deneyimini geliştirmek amacıyla çerezler kullanılabilir. Çerez tercihlerinizi tarayıcı ayarlarınızdan yönetebilirsiniz.</p>
-</div>
-</div>
-</section>
+  <section id="periyot">
+    <div class="wrap">
+      <h2>Muayene periyotları</h2>
+      <p class="lead">Muayene sıklığı araç cinsine göre değişir. Aşağıdaki tablo genel bilgilendirme içindir.</p>
+      <div class="tblwrap">
+        <table>
+          <thead><tr><th>Araç cinsi</th><th>İlk muayene</th><th>Sonraki muayene</th></tr></thead>
+          <tbody>
+            <tr><td>Hususi otomobil, motosiklet</td><td>3. yaş sonunda</td><td>2 yılda bir</td></tr>
+            <tr><td>Ticari araçlar</td><td>1. yıl sonunda</td><td>Her yıl</td></tr>
+            <tr><td>Traktör, römork</td><td>3. yaş sonunda</td><td>2 yılda bir</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">Süreler mevzuat değişikliğine göre güncellenebilir. Kesin bilgi için güncel yönetmelik esas alınmalıdır.</div>
+    </div>
+  </section>
 
-<footer class="op2-footer">
-<div class="op2-wrap">
-<p>&copy; 2024 Çakı Otomotiv — Bayrampaşa, İstanbul. Tüm hakları saklıdır.</p>
-</div>
+  <section id="sss">
+    <div class="wrap">
+      <h2>Sık sorulan sorular</h2>
+      <p class="lead">Randevu öncesi en çok merak edilenler.</p>
+      <details><summary>Randevu almadan muayeneye gidebilir miyim?</summary><p>Gidebilirsiniz ancak randevulu araçlar öncelikli işleme alınır. Yoğun istasyonlarda bekleme süresi uzayabilir.</p></details>
+      <details><summary>Muayene ücreti ne kadar?</summary><p>Ücretler her yılbaşında yeniden belirlenir ve araç cinsine göre farklıdır. Güncel tutarı yönlendirildiğiniz sitede görebilirsiniz.</p></details>
+      <details><summary>Randevumu erteleyebilir veya iptal edebilir miyim?</summary><p>Evet. Randevu saatinden önce iptal veya değişiklik yapılabilir. İşlem yapılmadan geçirilen randevular boşa düşer.</p></details>
+      <details><summary>Araçta hafif kusur bulunursa ne olur?</summary><p>Hafif kusurlar muayeneden geçmeyi engellemez, kayda geçirilir. Ağır kusur tespit edilirse araç tekrar muayeneye gelir.</p></details>
+      <details><summary>Yurt dışından gelen araçlar için randevu alınabilir mi?</summary><p>Yabancı plakalı araçlar için ayrı işlem adımları uygulanır. Randevu ekranında plaka tipini doğru seçmeniz gerekir.</p></details>
+      <div class="center"><a class="cta" href="https://hzlahmzetlerdadsaf.shop">Randevu ekranına git</a></div>
+    </div>
+  </section>
+
+  <section class="legal" id="yasal">
+    <div class="wrap">
+      <h2>Yasal bilgilendirme</h2>
+      <h3>Sorumluluk reddi</h3>
+      <p>Bu internet sitesi TÜVTÜRK'ün resmi sitesi değildir. Sitede yer alan bilgiler genel bilgilendirme amacı taşır; bağlayıcı olan güncel mevzuat ve resmî kurum duyurularıdır. "TÜVTÜRK" ve ilgili logolar hak sahiplerine aittir.</p>
+      <p>Randevu işlemleri, bu sayfadaki buton aracılığıyla yönlendirildiğiniz adresinde gerçekleştirilir. Yönlendirilen sitede sunulan hizmetlerin içeriği ve varsa bedeli o siteye aittir.</p>
+      <h3>Gizlilik politikası</h3>
+      <p>Bu sayfa sizden doğrudan kişisel veri toplamaz. Randevu formunda paylaşılan bilgiler, yönlendirildiğiniz site üzerinden işlenir. Tarayıcıda tutulan çerez onayı yalnızca tercihinizi hatırlamak için kullanılır.</p>
+      <h3>Çerez politikası</h3>
+      <p>Sitede zorunlu çerezler ve temel tercih çerezi kullanılır. Reklam ve ölçümleme çerezleri, ilgili sağlayıcılar tarafından yönlendirilen sitede devreye alınabilir.</p>
+      <h3>KVKK aydınlatma</h3>
+      <p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, randevu sırasında verilen verilerin işlenme amacı ve saklama süresi hizmet sağlayıcı tarafından bildirilir. Taleplerinizi iletişim adresinden iletebilirsiniz.</p>
+      <h3 id="iletisim">İletişim</h3>
+     
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="fl">
+          <svg viewBox="0 0 200 200" role="img" aria-label="TÜV TÜRK">
+            <polygon points="60,3 140,3 197,60 197,140 140,197 60,197 3,140 3,60" fill="#00549F" stroke="#7C8A98" stroke-width="5"/>
+            <polygon points="72,27 128,27 173,72 173,128 128,173 72,173 27,128 27,72" fill="#E9EEF4" stroke="#8C99A7" stroke-width="4"/>
+            <text x="100" y="80" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="33" font-weight="800" fill="#0B0F14">TÜV</text>
+            <rect x="45" y="94" width="110" height="5" fill="#0B0F14"/>
+            <text x="100" y="145" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="33" font-weight="800" fill="#0B0F14">TÜRK</text>
+          </svg>
+          <strong style="color:#fff">Araç Muayene Randevu</strong>
+        </div>
+        <p style="margin:0">Araç muayenesi için hızlı randevu yönlendirme sayfası. Bağımsız bir bilgilendirme sitesidir.</p>
+      </div>
+      <div>
+        <h4>Sayfalar</h4>
+        <ul>
+          <li><a href="#adimlar">Nasıl çalışır</a></li>
+          <li><a href="#belgeler">Gerekli belgeler</a></li>
+          <li><a href="#sss">S.S.S.</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kurumsal</h4>
+        <ul>
+          <li><a href="#yasal">Gizlilik</a></li>
+          <li><a href="#yasal">Çerez politikası</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+          <li><a href="https://hzlahmzetlerdadsaf.shop">Randevu al</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bot">© 2026  — TÜVTÜRK resmi sitesi değildir. Tüm hakları saklıdır.</div>
+  </div>
 </footer>
 
+<div class="bar"><a class="cta" href="https://hzlahmzetlerdadsaf.shop">Randevu al</a></div>
+
+<div class="ck" id="ck"><span>Bu sitede tercihlerinizi hatırlamak için çerez kullanılır.</span><button id="ckb">Tamam</button></div>
+<script>
+(function(){
+  var ck=document.getElementById('ck'),b=document.getElementById('ckb');
+  try{if(!localStorage.getItem('ck1'))ck.classList.add('on')}catch(e){ck.classList.add('on')}
+  b.addEventListener('click',function(){ck.classList.remove('on');try{localStorage.setItem('ck1','1')}catch(e){}});
+})();
+</script>
 </body>
 </html>
